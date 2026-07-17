@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stump Geeks — Stump Removal Is All We Do | Dane County, WI</title>
+<meta name="description" content="Obsessive stump removal experts serving Dane County & surrounding areas. Licensed & insured. One call gets you an exact price and time. 1-800-STUMP-GEEKS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700;800&family=Wix+Madefor+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#00A82D;
+    --black:#111111;
+    --white:#ffffff;
+    --gray:#555555;
+    --light:#f5f5f2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--white);
+    font-family:'Wix Madefor Text', Helvetica, Arial, sans-serif;
+    color:var(--black);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.wordmark{
+    font-family:'Wix Madefor Display', Helvetica, Arial, sans-serif;
+  }
+  img{max-width:50%;display:block;}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    background:var(--light);
+    color:var(--white);
+    text-align:center;
+    padding:14px 20px 16px;
+    overflow:hidden;
+  }
+  .topbar-info{
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.2px;
+    color:rgba(12, 12, 12, 0.85);
+    margin-bottom:16px;
+  }
+  .topbar-info span{color:var(--green);}
+  .topbar-info-break{display:none;}
+  .topbar-logo{
+    text-align:center;
+    margin-bottom:16px;
+  }
+  .topbar-logo img{
+    width:260px;
+    height:auto;
+    display:inline-block;
+  }
+  .topnav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:22px;
+  }
+  .topnav a{
+    color:var(--black);
+    opacity:.85;
+    text-decoration:none;
+    font-weight:700;
+    font-size:12px;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+  }
+  .topnav a:hover{color:var(--green);opacity:1;}
+  .topnav a.active{color:var(--green);opacity:1;}
+  @media (min-width:720px){
+    .topbar{padding:16px 28px 20px;}
+    .topbar-logo img{width:340px;}
+    .topnav{gap:34px;}
+  }
+
+  /* ---------- main stacked copy ---------- */
+  .stack{
+    max-width:420px;
+    margin:0 auto;
+    padding:64px 24px 30px;
+    text-align:center;
+  }
+  .stack h2{
+    font-size:34px;
+    line-height:1.14;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    margin-bottom:40px;
+  }
+  .stack h2.green{color:var(--green);}
+  .stack .phone{
+    font-size:36px;
+    color:var(--green);
+  }
+
+  /* ---------- gallery ---------- */
+  .gallery-caption{
+    text-align:center;
+    font-weight:800;
+    font-size:15px;
+    color:var(--gray);
+    padding-bottom:10px;
+  }
+  .gallery{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+    max-width:960px;
+    margin:0 auto;
+    padding:0 24px;
+    align-items:start;
+  }
+  .gallery img{
+    width:100%;
+    max-width:100%;
+    height:auto;
+    display:block;
+  }
+  .gallery-insta{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    gap:12px;
+    color:var(--black);
+  }
+  .gallery-insta svg{
+    width:100px;
+    height:100px;
+  }
+  .gallery-insta p{
+    font-weight:800;
+    font-size:16px;
+    margin:0;
+  }
+  @media (max-width:640px){
+    .gallery{
+      grid-template-columns:1fr;
+      gap:20px;
+      padding:0 20px;
+    }
+  }
+
+  /* ---------- testimonials ---------- */
+  .testimonials{
+    max-width:520px;
+    margin:0 auto;
+    padding:30px 28px 50px;
+    text-align:center;
+  }
+  .testimonials blockquote{
+    font-size:15.5px;
+    line-height:1.5;
+    font-weight:500;
+    margin-bottom:32px;
+  }
+  .testimonials cite{
+    display:block;
+    font-style:normal;
+    font-weight:800;
+    margin-top:6px;
+    font-size:15px;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq{
+    background:var(--light);
+    padding:70px 24px 60px;
+  }
+  .faq-inner{
+    max-width:640px;
+    margin:0 auto;
+    text-align:center;
+  }
+  .faq-inner > h2{
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    margin-bottom:10px;
+  }
+  .faq-inner > .faq-phone{
+    font-weight:800;
+    color:var(--green);
+    font-size:20px;
+    margin-bottom:44px;
+  }
+  .faq-item{margin-bottom:38px;}
+  .faq-item h3{
+    font-size:20px;
+    font-weight:800;
+    margin-bottom:10px;
+    letter-spacing:-0.02em;
+  }
+  .faq-item p{
+    font-size:15.5px;
+    line-height:1.5;
+    font-weight:500;
+  }
+  .faq-item p + p{margin-top:10px;}
+  .faq-item ol{
+    display:inline-block;
+    text-align:left;
+    font-size:15.5px;
+    line-height:1.7;
+    font-weight:500;
+    margin-top:6px;
+  }
+
+  /* ---------- contact modal ---------- */
+  .modal-overlay{
+    position:fixed;
+    inset:0;
+    z-index:1000;
+    display:flex;
+    align-items:flex-start;
+    justify-content:center;
+    overflow-y:auto;
+    padding:48px 20px;
+    background:rgba(17,17,17,0);
+    visibility:hidden;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .25s ease, background .25s ease, visibility 0s .25s;
+  }
+  .modal-overlay:target{
+    visibility:visible;
+    opacity:1;
+    background:rgba(17,17,17,.65);
+    pointer-events:auto;
+    transition:opacity .25s ease, background .25s ease;
+  }
+  .modal-backdrop{
+    position:fixed;
+    inset:0;
+  }
+  .modal-close{
+    position:absolute;
+    top:12px;
+    right:14px;
+    width:34px;
+    height:34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--black);
+    font-size:24px;
+    line-height:1;
+    text-decoration:none;
+    font-weight:600;
+  }
+  .modal-close:hover{background:#f0f0ec;}
+  .contact{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:560px;
+    margin:auto;
+    background:var(--white);
+    padding:56px 24px 44px;
+  }
+  .contact-inner{
+    max-width:520px;
+    margin:0 auto;
+    text-align:center;
+  }
+  .contact-inner h2{
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    margin-bottom:8px;
+  }
+  .contact-inner .sub{
+    font-weight:500;
+    color:var(--gray);
+    margin-bottom:34px;
+    font-size:15px;
+  }
+  .contact form{text-align:left;}
+  .field{margin-bottom:18px;}
+  .field label{
+    display:block;
+    font-weight:700;
+    font-size:14px;
+    margin-bottom:6px;
+  }
+  .field input, .field textarea{
+    width:100%;
+    font-family:inherit;
+    font-size:15px;
+    padding:12px 14px;
+    border:1.5px solid #cfcfc9;
+    background:var(--white);
+  }
+  .field input:focus, .field textarea:focus{
+    outline:2px solid var(--green);
+    border-color:var(--green);
+  }
+  .field textarea{min-height:120px;resize:vertical;}
+  .contact button[type=submit]{
+    width:100%;
+    background:var(--green);
+    color:var(--white);
+    font-family:inherit;
+    font-weight:800;
+    font-size:16px;
+    padding:14px;
+    border:none;
+    cursor:pointer;
+    letter-spacing:.3px;
+  }
+  .contact button[type=submit]:hover{background:#008f24;}
+  .form-note{
+    margin-top:14px;
+    font-size:13px;
+    color:var(--gray);
+    text-align:center;
+    font-weight:500;
+  }
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:var(--light);
+    position:relative;
+  }
+  .info{
+    color:var(--black);
+    padding:36px 24px 0;
+  }
+  .info-inner{
+    max-width:760px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:36px;
+    text-align:center;
+  }
+  @media (min-width:640px){
+    .info-inner{grid-template-columns:1fr 1fr;text-align:left;}
+  }
+  .info h3{
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--green);
+    margin-bottom:8px;
+  }
+  .info p{
+    font-weight:500;
+    font-size:15.5px;
+    line-height:1.5;
+  }
+  .brand{
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    gap:18px;
+    position:relative;
+    z-index:2;
+    padding:0 20px;
+    margin:28px 0 -20px;
+  }
+  .brand img{
+    width:190px;
+    height:auto;
+    transform:translateY(36px);
+  }
+  .wordmark{
+    font-weight:800;
+    font-size:72px;
+    letter-spacing:-0.02em;
+    line-height:1;
+    color:var(-- black);
+    padding-bottom:56px;
+    white-space:nowrap;
+  }
+  .wordmark sup{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0;
+  }
+  .grass{
+    width:100%;
+    height:140px;
+    background:url('images/grass-strip.jpg') center center / cover no-repeat;
+    position:relative;
+  }
+  .copyright{
+    position:absolute;
+    right:12px;
+    bottom:1px;
+    color:rgba(5, 4, 4, 0.85);
+    font-size:11px;
+    font-weight:600;
+    z-index:3;
+  }
+  @media (max-width:639px){
+    .info-inner{gap:24px;}
+  }
+  @media (max-width:560px){
+    .stack h2{font-size:29px;}
+    .stack .phone{font-size:31px;}
+    .wordmark{font-size:24px;letter-spacing:-0.02em;padding-bottom:16px;}
+    .brand{gap:10px;margin:24px 0 -12px;}
+    .brand img{width:85px;transform:translateY(20px);}
+    .topbar-logo img{width:220px;}
+    .topbar-info{font-size:11px;}
+    .topbar-info-break{display:inline;}
+    .info{padding-top:28px;}
+    .grass{height:105px;}
+  }
+
+  /* ---------- motion ---------- */
+  /* Hidden starting states only ever apply once JS has proven it can run
+     the reveal logic (html.js-anim is added by the script at the end of
+     body). If JS fails, nothing here matches and everything stays visible. */
+  .js-anim .load-in{
+    opacity:0;
+    transform:translateY(20px);
+    animation:loadInUp .55s cubic-bezier(.22,.68,.36,1) forwards;
+  }
+  @keyframes loadInUp{
+    to{opacity:1;transform:translateY(0);}
+  }
+  .js-anim .reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .6s cubic-bezier(.22,.68,.36,1), transform .6s cubic-bezier(.22,.68,.36,1);
+  }
+  .js-anim .reveal.is-visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+  .js-anim .reveal-pop{
+    transform:scale(.92);
+    transition-duration:.5s;
+  }
+  .js-anim .reveal-pop.is-visible{
+    transform:scale(1);
+  }
+  @keyframes phoneShake{
+    0%,100%{transform:translateX(0);}
+    20%{transform:translateX(-4px);}
+    40%{transform:translateX(4px);}
+    60%{transform:translateX(-4px);}
+    80%{transform:translateX(4px);}
+  }
+  .shake{
+    animation:phoneShake .5s ease-in-out;
+  }
+  @media (prefers-reduced-motion: reduce){
+    .js-anim .load-in,
+    .js-anim .reveal,
+    .js-anim .reveal-pop{
+      opacity:1 !important;
+      transform:none !important;
+      animation:none !important;
+      transition:none !important;
+    }
+    .shake{animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <div class="topbar-info">
+    Serving <span>Dane County &amp; Surrounding Areas</span><br class="topbar-info-break">Licensed &amp; Insured
+  </div>
+  <div class="topbar-logo">
+    <img src="images/stumpgeeks-logo-badge.jpg" alt="Stump Geeks logo">
+  </div>
+  <nav class="topnav" aria-label="Primary">
+    <a href="#home">Home</a>
+    <a href="#faq">FAQ</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ============ MAIN COPY ============ -->
+<main class="stack" id="home">
+  <h2 class="green">Storm damage?</h2>
+  <h2 class="green">Tree disease or removal?</h2>
+  <h2 class="green">Site prep for land development, a new deck, patio, or construction project?</h2>
+  <h2 class="green">You&rsquo;re an arborist that doesn&rsquo;t want the logistical hassle,</h2>
+  <h2 class="green">a homeowner who just wants their yard back,</h2>
+  <h2 class="green">a real estate developer or landowner prepping a site,</h2>
+  <h2 class="green">You have a tree stump that needs removal?</h2>
+
+  <h2>Perfect.</h2>
+  <h2>Stump removal is all we do.</h2>
+  <h2>And we geek out on it like nobody else.</h2>
+  <h2>Why call a company that juggles seven different services when you can call the obsessed specialists who live and breathe stumps?</h2>
+  <h2>When you need brain surgery, get a brain surgeon &mdash; not an ordinary doctor.</h2>
+  <h2>When you have a stump to get rid of, you don&rsquo;t want a full-service arborist or landscaper who treats stump grinding as a second-priority add-on.</h2>
+  <h2>We are obsessive stump removal experts.</h2>
+  <h2>We&rsquo;re obsessed with being the dependable, honest StumpGeeks your community can actually count on.</h2>
+  <h2>Need a fast, reliable quote?</h2>
+  <h2>Call us and we&rsquo;ll get you a solid price &mdash; often right on the call after just a few quick questions. No runaround. Just clear pricing so you can move forward.</h2>
+
+  <h2 class="phone">Call 1-800-STUMP-GEEKS</h2>
+
+  <h2>Oh, and tell us if you just want the ground-up stump remains left as is or taken away.</h2>
+  <h2>One call with our obsessive stump removal experts.</h2>
+  <h2>You&rsquo;ll get your exact price and time.</h2>
+  <h2 class="green">So kiss that stump goodbye.</h2>
+</main>
+
+<!-- ============ GALLERY ============ -->
+<p class="gallery-caption">Stumps? What stumps?</p>
+<section class="gallery" aria-label="Our work">
+  <img src="images/stump1.jpg" alt="Front yard where a tree stump has been completely removed">
+  <img src="images/stump11.jpg" alt="Home exterior with the old stump fully ground out">
+  <img src="images/stump6.jpg" alt="Landscaped yard with the stump removed near the entryway">
+  <img src="images/stump5.jpg" alt="Lawn with the outline of a stump that is now gone">
+  <img src="images/stump8.jpg" alt="Clean green lawn after stump grinding">
+  <div class="gallery-insta">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+      <circle cx="12" cy="12" r="4"></circle>
+      <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none"></circle>
+    </svg>
+    <p>to see our work.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="reviews" aria-label="Testimonials">
+  <blockquote>
+    &ldquo;It was easier than ordering pizza and way more satisfying. Fast, clean, and the stump was just&hellip; gone.&rdquo;
+    <cite>&mdash; Bob and Tammy T (Homeowners)</cite>
+  </blockquote>
+  <blockquote>
+    &ldquo;After the storm took down our big pin oak, the crew left a monster stump. By the next afternoon you&rsquo;d never know it was there. Arborists trust these guys as the pros who finish the job right.&rdquo;
+    <cite>&mdash; Mike and Sara B</cite>
+  </blockquote>
+  <blockquote>
+    &ldquo;We lost our tree last summer. The leftover stump was destroying mower blades, creating trip hazards, and just plain ugly. StumpGeeks gave us a guaranteed price on the call in under a minute. Should&rsquo;ve called sooner &mdash; lesson learned.&rdquo;
+    <cite>&mdash; Paul and Tracy M (Homeowners)</cite>
+  </blockquote>
+  <blockquote>
+    &ldquo;Storm season is rough on our subdivision. Insurance handled the crushed van, but StumpGeeks made the stump disappear without drama. I&rsquo;ve told every neighbor about them.&rdquo;
+    <cite>&mdash; Tom and Jenny R (Homeowners)</cite>
+  </blockquote>
+  <blockquote>
+    &ldquo;Had an old stump out back for years. Called three companies. Two wouldn&rsquo;t quote over the phone. StumpGeeks asked the right questions, gave me the exact price they charged, and showed up. Wish every company operated like this.&rdquo;
+    <cite>&mdash; Ron W (Property Owner)</cite>
+  </blockquote>
+  <blockquote>
+    &ldquo;Our HOA hears complaints year-round, but when oak wilt hit our trees, StumpGeeks turned a big mess into a non-issue. Residents actually thanked us. If only they handled roofs too!&rdquo;
+    <cite>&mdash; Karen K, HOA Board</cite>
+  </blockquote>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="faq-inner">
+    <h2>Frequently (really!) Asked Questions</h2>
+    <p class="faq-phone">1-800-Stump-Geeks</p>
+
+    <div class="faq-item">
+      <h3>Are all tree stumps the same?</h3>
+      <p>Yes and no. (Don&rsquo;t give up&hellip; hear us out)&hellip;</p>
+      <p>Some stumps are dense, some are soft, some are hard, some stumps have twin trunks. But our stump grinding equipment (and expertise) makes quick work of whatever ex-tree is on your property now.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How long does it take to remove a stump?</h3>
+      <p>Longer than it takes to microwave popcorn but far quicker than it takes to cook and eat a Sunday roast.</p>
+      <p>Not a good answer?</p>
+      <p>Okay, our average stump removals are less than an hour from the time we arrive to when we drive away.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What makes stump removal more or less expensive?</h3>
+      <p>Several things can make your stump removal slower or more difficult&hellip; if your stump is more than a few inches high, if the stump is too close to a wall or fence, if the stump is really far away from your driveway or street, or if the stump is located on very steep or uneven ground. Or if we have to dig out the ground to expose the stump.</p>
+      <p>Oh and, if it&rsquo;s the end of the world, aliens are attacking and it&rsquo;s raining fireballs&hellip; well, that might take a while.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Do you use chemicals?</h3>
+      <p>Or use fire? What?</p>
+      <p>Do you mean prescription drugs?</p>
+      <p>Oh &ndash; you mean chemicals designed to burn or dissolve the stump? Never. Because why introduce poisonous chemicals into your lawn or property? Fire is flashy and looks cool but it still is dangerous and sends ash into your air, so no.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Does it matter how tall my stump is?</h3>
+      <p>Yes, if your stump is, say, three feet high &ndash; it&rsquo;s not really a stump and we have to add time to get our chainsaw out to reduce it down to grinding height.</p>
+      <p>But don&rsquo;t worry, this is part of our first call, where we ask all these questions and tell you in advance, exactly what it will take to do the removal and the guaranteed exact cost.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Are you the cheapest or the most expensive?</h3>
+      <p>We&rsquo;re not the cheapest. The cheapest is a guy with a saw and shovel in his truck&hellip; among many empty beer cans.</p>
+      <p>We&rsquo;re not the most expensive, because the most expensive guys might have a lot of heavy bills to pay and say to themselves, &ldquo;Let&rsquo;s see how much they&rsquo;ll pay&rdquo; and yes &ndash; some people pay whatever they&rsquo;re told to pay.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Is stump grinding better than burning or hand saw or hatchet work?</h3>
+      <p>Are you suggesting doing it yourself? Well, grinding is fast, efficient and affordable and all you have to do is pay us and watch, or just do whatever you want &ndash; we&rsquo;ll be gone soon. You don&rsquo;t even have to be there, as long as we know it&rsquo;s your property and there&rsquo;s no funny business.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What neighborhoods and cities do you serve?</h3>
+      <p>All of Dane County &amp; surrounding areas.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Why did you choose stump removal as a business?</h3>
+      <p>The founder&rsquo;s brother-in-law is an arborist, so trees are in the family.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How long does a removal take and how much noise do you make?</h3>
+      <p>Again, we&rsquo;re there and gone in under an hour. The noise is there for a few minutes and if the neighborhood teen has a garage band, well, then you can certainly handle stump grinding for a few minutes.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Do I need to be home when do you do the work?</h3>
+      <p>No. But this IS your home or property, and this IS the stump you want removed and you&rsquo;re not pranking your neighbor, right?</p>
+      <p>And you answered all our questions on the first call, so that should be fine. If we don&rsquo;t make it easier for you, then we shouldn&rsquo;t be in business.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Is there any risk of damaging electric lines, sprinkler systems, or other utilities?</h3>
+      <p>Safety is #1 for us at StumpGeeks. We always call Diggers Hotline and take responsibility for having public utilities located. For any private utilities on your property, it is the owner&rsquo;s responsibility to inform us and have them located and marked before we grind.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What other questions do people ask you besides these?</h3>
+      <p>Well, here are some of the answers.</p>
+      <p>You figure out the questions.</p>
+      <ol>
+        <li>Green.</li>
+        <li>French fries.</li>
+        <li>Vanilla and chocolate are equally wonderful.</li>
+        <li>Next Generation was the best Star Trek.</li>
+        <li>We wonder why people don&rsquo;t want the metric system.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT MODAL ============ -->
+<div class="modal-overlay" id="contact">
+  <a href="#" class="modal-backdrop" aria-label="Close contact form"></a>
+  <section class="contact" aria-label="Contact form">
+    <a href="#" class="modal-close" aria-label="Close">&times;</a>
+    <div class="contact-inner">
+      <h2>Contact Us</h2>
+      <p class="sub">Questions? Want a quote? Send us a message and we&rsquo;ll get right back to you.</p>
+      <form action="https://formsubmit.co/info@stumpgeeks.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from stumpgeeks.com">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="field">
+          <label for="name">Full Name*</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Phone*</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="email">Email*</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="message">Message/Questions</label>
+          <textarea id="message" name="message"></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+        <p class="form-note">We&rsquo;ll respond during business hours, 7AM &ndash; 6PM.</p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="info">
+    <div class="info-inner">
+      <div>
+        <h3>Contact</h3>
+        <p>Call or Text [number TBD]<br>
+        info@stumpgeeks.com<br>
+        Hours: 7AM &ndash; 6PM</p>
+      </div>
+      <div>
+        <h3>Service Areas</h3>
+        <p>All of Dane County &amp; Surrounding Areas</p>
+      </div>
+    </div>
+    <div class="brand">
+      <img src="images/stump-logo-cropped.png" alt="Stump Geeks dotted stump logo">
+      <div class="wordmark">stump geeks<sup>&trade;</sup></div>
+    </div>
+  </div>
+  <div class="grass">
+    <div class="copyright">&copy;2026 stumpgeeks</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduceMotion || !('IntersectionObserver' in window)){
+    return; // leave every element in its normal, fully-visible state
+  }
+
+  document.documentElement.classList.add('js-anim');
+
+  function shake(el){
+    el.classList.remove('shake');
+    void el.offsetWidth; // force reflow so the animation can restart
+    el.classList.add('shake');
+  }
+
+  /* ---- load-in: top bar + first few green headlines ---- */
+  var loadInEls = [document.querySelector('.topbar')]
+    .concat(Array.prototype.slice.call(document.querySelectorAll('.stack h2')).slice(0, 3))
+    .filter(Boolean);
+  loadInEls.forEach(function(el, i){
+    el.classList.add('load-in');
+    el.style.animationDelay = (i * 120) + 'ms';
+  });
+
+  /* ---- scroll reveal: remaining headlines, gallery, testimonials, FAQ ---- */
+  var revealTargets = [];
+
+  Array.prototype.slice.call(document.querySelectorAll('.stack h2')).slice(3).forEach(function(el){
+    el.classList.add('reveal');
+    revealTargets.push(el);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.testimonials blockquote'), function(el){
+    el.classList.add('reveal');
+    revealTargets.push(el);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(el){
+    el.classList.add('reveal');
+    revealTargets.push(el);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.gallery'), function(grid){
+    Array.prototype.forEach.call(grid.children, function(img, idx){
+      img.classList.add('reveal', 'reveal-pop');
+      img.style.transitionDelay = (idx * 100) + 'ms';
+      revealTargets.push(img);
+    });
+  });
+
+  /* Observers are set up after the window 'load' event (images included) so
+     the page has its true final height. Setting them up too early, while
+     images are still loading and the page is shorter than its final layout,
+     would make far-below-the-fold elements read as "in view" by mistake. */
+  function startObservers(){
+    var revealObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.15});
+    revealTargets.forEach(function(el){ revealObserver.observe(el); });
+
+    /* ---- phone number attention shake ---- */
+    var phone = document.querySelector('.phone');
+    if(phone){
+      var shakeInterval = null;
+      var shakeStartTimer = null;
+      var phoneObserver = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if(entry.isIntersecting){
+            if(!shakeStartTimer && !shakeInterval){
+              shakeStartTimer = setTimeout(function(){
+                shakeStartTimer = null;
+                shake(phone);
+                shakeInterval = setInterval(function(){ shake(phone); }, 4000);
+              }, 650); // let the fade-up reveal finish before the first shake
+            }
+          } else {
+            if(shakeStartTimer){ clearTimeout(shakeStartTimer); shakeStartTimer = null; }
+            if(shakeInterval){ clearInterval(shakeInterval); shakeInterval = null; }
+          }
+        });
+      }, {threshold: 0.5});
+      phoneObserver.observe(phone);
+    }
+  }
+
+  if(document.readyState === 'complete'){
+    startObservers();
+  } else {
+    window.addEventListener('load', startObservers);
+  }
+
+  /* ---- one-time shake for the top bar's phone line, if present ---- */
+  var topbarPhone = document.querySelector('.topbar .call-text');
+  if(topbarPhone){
+    setTimeout(function(){ shake(topbarPhone); }, 900);
+  }
+})();
+</script>
+
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+
+  var sectionIds = ['home', 'faq', 'reviews'];
+  var links = {};
+  sectionIds.forEach(function(id){
+    links[id] = document.querySelector('.topnav a[href="#' + id + '"]');
+  });
+  var targets = sectionIds
+    .map(function(id){ return {id: id, el: document.getElementById(id)}; })
+    .filter(function(t){ return t.el; });
+
+  function setActive(id){
+    sectionIds.forEach(function(key){
+      if(links[key]){ links[key].classList.toggle('active', key === id); }
+    });
+  }
+
+  /* Watch a thin band near the vertical middle of the viewport; whichever
+     section is crossing it "wins" as the active nav link. */
+  var spyObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        setActive(entry.target.id);
+      }
+    });
+  }, {rootMargin: '-45% 0px -50% 0px', threshold: 0});
+
+  targets.forEach(function(t){ spyObserver.observe(t.el); });
+})();
+</script>
+
+</body>
+</html>
